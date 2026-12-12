@@ -1,2 +1,3 @@
 # git-practice
-Git feature branch
+Git Practice repo
+This Repo is created to practice git & github features
