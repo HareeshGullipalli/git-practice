@@ -1,0 +1,10 @@
+- name: hello-from-github
+  description: First job imported from GitHub
+  group: DevOps-Practice
+  loglevel: INFO
+  executionEnabled: true
+  sequence:
+    keepgoing: false
+    strategy: node-first
+    commands:
+      - exec: echo "Hello from GitHub and Rundeck!"
