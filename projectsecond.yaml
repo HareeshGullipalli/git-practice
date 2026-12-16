@@ -1,25 +1,17 @@
-- name: hello-from-github
-  description: Linux system health check
+- name: system-health-check
+  uuid: "a1234567-b123-c123-d123-e12345678901"
   group: DevOps-Practice
+  description: Linux system health check
   loglevel: INFO
   executionEnabled: true
-
   sequence:
     keepgoing: false
-    strategy: node-first
     commands:
-      - exec: echo "Starting system health check"
-
+      - exec: echo "Starting health check"
       - exec: hostname
-
       - exec: date
-
       - exec: uptime
-
       - exec: df -h
-
       - exec: free -m
-
       - exec: whoami
-
-      - exec: echo "Health check completed successfully"
+      - exec: echo "Health check completed"

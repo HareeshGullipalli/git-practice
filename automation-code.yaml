@@ -1,10 +1,16 @@
-- name: hello-from-github
-  description: First job imported from GitHub
+- name: linux-basic-info
+  uuid: "b2345678-c234-d234-e234-f23456789012"
   group: DevOps-Practice
+  description: Linux basic information
   loglevel: INFO
   executionEnabled: true
   sequence:
     keepgoing: false
-    strategy: node-first
     commands:
-      - exec: echo "Hello from GitHub and Rundeck!"
+      - exec: echo "Checking Linux information"
+      - exec: uname -a
+      - exec: cat /etc/os-release
+      - exec: ip addr
+      - exec: ls -lah /tmp
+      - exec: ps -ef
+      - exec: echo "Information check completed"
