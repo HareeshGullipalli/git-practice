@@ -10,7 +10,7 @@
       - exec: echo "Checking Linux information"
       - exec: uname -a
       - exec: cat /etc/os-release
-      - exec: ip addr
+      - exec: hostname
       - exec: ls -lah /tmp
       - exec: ps -ef
       - exec: echo "Information check completed"
