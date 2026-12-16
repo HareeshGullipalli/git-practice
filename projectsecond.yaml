@@ -1,0 +1,25 @@
+- name: hello-from-github
+  description: Linux system health check
+  group: DevOps-Practice
+  loglevel: INFO
+  executionEnabled: true
+
+  sequence:
+    keepgoing: false
+    strategy: node-first
+    commands:
+      - exec: echo "Starting system health check"
+
+      - exec: hostname
+
+      - exec: date
+
+      - exec: uptime
+
+      - exec: df -h
+
+      - exec: free -m
+
+      - exec: whoami
+
+      - exec: echo "Health check completed successfully"
