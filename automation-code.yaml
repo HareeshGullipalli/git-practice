@@ -5,7 +5,7 @@
   loglevel: INFO
   executionEnabled: true
   sequence:
-    keepgoing: false
+    keepgoing: true
     commands:
       - exec: echo "Checking Linux information"
       - exec: uname -a
